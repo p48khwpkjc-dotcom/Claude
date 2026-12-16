@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T11:13:05+00:00",
+  "generated_at": "2026-12-16T06:54:44+00:00",
   "strategy": "tech-rotation",
-  "signal_date": "2026-12-14",
+  "signal_date": "2026-12-15",
   "benchmark": "QQQ",
   "executed": true,
   "due": false,
@@ -16,10 +16,10 @@
   "exposure": {
     "exposure": 0.0,
     "regime_ok": false,
-    "vol_scalar": 0.5179651361843809,
+    "vol_scalar": 1.0,
     "drawdown_scalar": 1.0,
-    "realized_vol": 0.34751373678541386,
-    "current_drawdown": 0.1067379616334102
+    "realized_vol": null,
+    "current_drawdown": 0.0
   },
   "turnover": {
     "planned": 0.0,
@@ -46,7 +46,7 @@
   "notes": [
     "Kein Rebalancing faellig: letzter Lauf 2026-12-01, naechster im Folgemonat",
     "Regime-Filter aktiv: QQQ unter SMA200, Exposure auf 0% gekappt",
-    "Vol-Targeting: erwartete Portfoliovol 34.8% ueber Ziel 18.0%, Skalierung 0.52"
+    "kein Titel besteht die Eignungspruefung"
   ],
   "orders": [],
   "equity_history": [
@@ -289,126 +289,50 @@
     {
       "date": "2026-12-14",
       "equity": 94797.24823017196
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 94797.24823017196
     }
   ],
   "tickers": [
     {
       "ticker": "AAPL",
       "rank": 7,
-      "score": 0.6484940986650908,
+      "score": 0.5376851526570402,
       "metrics": {
-        "mom_12_1": 0.28085580807630217,
-        "mom_6_1": 0.19916311183062008,
-        "mom_3_0": 0.004776891294084429,
-        "risk_adj_mom": 1.3078963447037444,
-        "volatility": 0.21473858323223596,
-        "price": 332.6700134277344
+        "mom_12_1": 0.28471751083220775,
+        "mom_6_1": 0.19251494109723888,
+        "mom_3_0": null,
+        "risk_adj_mom": 1.3156969008486907,
+        "volatility": 0.2164005331688101,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.1131968994788756,
+          "z": 0.10119071968805968,
           "weight": 0.4,
-          "contribution": 0.045278759791550244
+          "contribution": 0.04047628787522387
         },
         "mom_6_1": {
-          "z": 1.0005515282259279,
+          "z": 0.9700831491608438,
           "weight": 0.3,
-          "contribution": 0.30016545846777837
+          "contribution": 0.29102494474825313
         },
         "mom_3_0": {
-          "z": 0.6512839051741564,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.09769258577612346
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 1.3690486308642582,
+          "z": 1.3745594668904213,
           "weight": 0.15,
-          "contribution": 0.20535729462963873
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "checks": [
-        {
-          "rule": "data",
-          "ok": true,
-          "value": null,
-          "limit": null,
-          "detail": null
-        },
-        {
-          "rule": "liquidity",
-          "ok": true,
-          "value": 14785201459.557495,
-          "limit": 50000000.0,
-          "detail": null
-        },
-        {
-          "rule": "volatility",
-          "ok": true,
-          "value": 0.21473858323223596,
-          "limit": 0.9,
-          "detail": null
-        },
-        {
-          "rule": "abs_momentum",
-          "ok": true,
-          "value": 0.28085580807630217,
-          "limit": 0.0,
-          "detail": null
-        },
-        {
-          "rule": "sma",
-          "ok": true,
-          "value": 332.6700134277344,
-          "limit": 308.8989205932617,
-          "detail": null
-        }
-      ],
-      "data_ok": true,
-      "data_reason": null,
-      "selected": true,
-      "current_weight": 0.0,
-      "target_weight": 0.0,
-      "shares": 0.0
-    },
-    {
-      "ticker": "MSFT",
-      "rank": 10,
-      "score": 0.33191915938712635,
-      "metrics": {
-        "mom_12_1": 0.08862604719325251,
-        "mom_6_1": 0.3107478178880836,
-        "mom_3_0": -0.13699475483818302,
-        "risk_adj_mom": 0.2796178707064293,
-        "volatility": 0.31695415950828465,
-        "price": 428.1900024414063
-      },
-      "signals": {
-        "mom_12_1": {
-          "z": -0.239537986892899,
-          "weight": 0.4,
-          "contribution": -0.0958151947571596
-        },
-        "mom_6_1": {
-          "z": 1.4570834964781063,
-          "weight": 0.3,
-          "contribution": 0.4371250489434319
-        },
-        "mom_3_0": {
-          "z": -0.08532568723835,
-          "weight": 0.15,
-          "contribution": -0.0127988530857525
-        },
-        "risk_adj_mom": {
-          "z": 0.022721055244043737,
-          "weight": 0.15,
-          "contribution": 0.0034081582866065606
+          "contribution": 0.2061839200335632
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -421,30 +345,112 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 13177232185.805359,
+          "value": 14630899831.02931,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.31695415950828465,
+          "value": 0.2164005331688101,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.08862604719325251,
+          "value": 0.28471751083220775,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 428.1900024414063,
-          "limit": 447.3137814331055,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 309.124304766631,
+          "detail": "SMA200 nicht berechenbar"
+        }
+      ],
+      "data_ok": true,
+      "data_reason": null,
+      "selected": false,
+      "current_weight": 0.0,
+      "target_weight": 0.0,
+      "shares": 0.0
+    },
+    {
+      "ticker": "MSFT",
+      "rank": 9,
+      "score": 0.380875697685699,
+      "metrics": {
+        "mom_12_1": 0.10171476500421783,
+        "mom_6_1": 0.3327227206040726,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.3191954503762777,
+        "volatility": 0.31865982075970456,
+        "price": null
+      },
+      "signals": {
+        "mom_12_1": {
+          "z": -0.23362300920633158,
+          "weight": 0.4,
+          "contribution": -0.09344920368253264
+        },
+        "mom_6_1": {
+          "z": 1.5519712842491955,
+          "weight": 0.3,
+          "contribution": 0.46559138527475863
+        },
+        "mom_3_0": {
+          "z": null,
+          "weight": 0.15,
+          "contribution": null
+        },
+        "risk_adj_mom": {
+          "z": 0.05822344062315331,
+          "weight": 0.15,
+          "contribution": 0.008733516093472995
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
+      "checks": [
+        {
+          "rule": "data",
+          "ok": true,
+          "value": null,
+          "limit": null,
+          "detail": null
+        },
+        {
+          "rule": "liquidity",
+          "ok": true,
+          "value": 13049850235.527279,
+          "limit": 50000000.0,
+          "detail": null
+        },
+        {
+          "rule": "volatility",
+          "ok": true,
+          "value": 0.31865982075970456,
+          "limit": 0.9,
+          "detail": null
+        },
+        {
+          "rule": "abs_momentum",
+          "ok": true,
+          "value": 0.10171476500421783,
+          "limit": 0.0,
+          "detail": null
+        },
+        {
+          "rule": "sma",
+          "ok": false,
+          "value": null,
+          "limit": 447.5707544681415,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -456,42 +462,42 @@
     },
     {
       "ticker": "NVDA",
-      "rank": 33,
-      "score": -0.7303800514383355,
+      "rank": 32,
+      "score": -0.5026897778327916,
       "metrics": {
-        "mom_12_1": -0.07931854971890717,
-        "mom_6_1": -0.21687001741689527,
-        "mom_3_0": -0.4164227699668325,
-        "risk_adj_mom": -0.09541152798155086,
-        "volatility": 0.8313308820947141,
-        "price": 123.62000274658205
+        "mom_12_1": -0.06735772564799147,
+        "mom_6_1": -0.21396157646355152,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.08042512896072473,
+        "volatility": 0.8375208907763807,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.5477104469554437,
+          "z": -0.5429505594166206,
           "weight": 0.4,
-          "contribution": -0.21908417878217748
+          "contribution": -0.21718022376664825
         },
         "mom_6_1": {
-          "z": -0.7015851719027651,
+          "z": -0.7168693408693388,
           "weight": 0.3,
-          "contribution": -0.21047555157082953
+          "contribution": -0.21506080226080165
         },
         "mom_3_0": {
-          "z": -1.53716293359803,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.23057444003970448
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.46830587363749343,
+          "z": -0.4696583453689444,
           "weight": 0.15,
-          "contribution": -0.07024588104562401
+          "contribution": -0.07044875180534166
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-7.9%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-6.7%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -504,30 +510,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 48464881608.201065,
+          "value": 48286630897.38396,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.8313308820947141,
+          "value": 0.8375208907763807,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.07931854971890717,
+          "value": -0.06735772564799147,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-7.9%)"
+          "detail": "absolutes Momentum negativ (-6.7%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 123.62000274658205,
-          "limit": 199.43070476531983,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 199.5194853586168,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -539,42 +545,42 @@
     },
     {
       "ticker": "GOOGL",
-      "rank": 29,
-      "score": -0.5245258747388702,
+      "rank": 30,
+      "score": -0.4795873157769078,
       "metrics": {
-        "mom_12_1": -0.042086085794314054,
-        "mom_6_1": -0.19076213889019666,
-        "mom_3_0": -0.22663444524505183,
-        "risk_adj_mom": -0.10270639626612688,
-        "volatility": 0.4097708353554049,
-        "price": 266.5899963378906
+        "mom_12_1": -0.041852752554084494,
+        "mom_6_1": -0.20707276889325787,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.10131700855376419,
+        "volatility": 0.41308713266909375,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.47939017817160734,
+          "z": -0.49628778882109864,
           "weight": 0.4,
-          "contribution": -0.19175607126864294
+          "contribution": -0.19851511552843948
         },
         "mom_6_1": {
-          "z": -0.5947687309064117,
+          "z": -0.6882795193618574,
           "weight": 0.3,
-          "contribution": -0.1784306192719235
+          "contribution": -0.20648385580855722
         },
         "mom_3_0": {
-          "z": -0.551070831743366,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.0826606247615049
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.47785706291199304,
+          "z": -0.49725562959940733,
           "weight": 0.15,
-          "contribution": -0.07167855943679895
+          "contribution": -0.0745883444399111
         }
       },
       "eligible": false,
       "reasons": [
         "absolutes Momentum negativ (-4.2%)",
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -587,30 +593,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 10559530721.09848,
+          "value": 10597964867.097713,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.4097708353554049,
+          "value": 0.41308713266909375,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.042086085794314054,
+          "value": -0.041852752554084494,
           "limit": 0.0,
           "detail": "absolutes Momentum negativ (-4.2%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 266.5899963378906,
-          "limit": 334.3346145629883,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 334.47856224481785,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -622,40 +628,42 @@
     },
     {
       "ticker": "AMZN",
-      "rank": 12,
-      "score": 0.267663768692595,
+      "rank": 11,
+      "score": 0.16425785056115189,
       "metrics": {
-        "mom_12_1": 0.16136878521405573,
-        "mom_6_1": 0.08706608323290355,
-        "mom_3_0": 0.01956364481995676,
-        "risk_adj_mom": 0.4572431960064411,
-        "volatility": 0.3529167555109613,
-        "price": 253.27999877929688
+        "mom_12_1": 0.17892038014008493,
+        "mom_6_1": 0.08398375472402186,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.5037844480446766,
+        "volatility": 0.35515264680067676,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.10605760741227131,
+          "z": -0.09237103083699234,
           "weight": 0.4,
-          "contribution": -0.04242304296490853
+          "contribution": -0.03694841233479694
         },
         "mom_6_1": {
-          "z": 0.5419234696944847,
+          "z": 0.5196587157965061,
           "weight": 0.3,
-          "contribution": 0.1625770409083454
+          "contribution": 0.15589761473895183
         },
         "mom_3_0": {
-          "z": 0.7281121341250648,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.10921682011875972
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.2552863375359895,
+          "z": 0.30205765437997995,
           "weight": 0.15,
-          "contribution": 0.03829295063039843
+          "contribution": 0.04530864815699699
         }
       },
-      "eligible": true,
-      "reasons": [],
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
       "checks": [
         {
           "rule": "data",
@@ -667,35 +675,35 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 11045601982.036896,
+          "value": 10976356020.55889,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.3529167555109613,
+          "value": 0.35515264680067676,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.16136878521405573,
+          "value": 0.17892038014008493,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 253.27999877929688,
-          "limit": 248.84679985046387,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 249.05010035529207,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
       "data_reason": null,
-      "selected": true,
+      "selected": false,
       "current_weight": 0.0,
       "target_weight": 0.0,
       "shares": 0.0
@@ -703,40 +711,41 @@
     {
       "ticker": "META",
       "rank": 17,
-      "score": -0.05791049174771225,
+      "score": -0.08460905427748248,
       "metrics": {
-        "mom_12_1": -0.04134263199116517,
-        "mom_6_1": 0.05159763823137431,
-        "mom_3_0": -0.015032691482101068,
-        "risk_adj_mom": -0.08395952014413773,
-        "volatility": 0.4924114849654941,
-        "price": 659.1400146484375
+        "mom_12_1": -0.0005640571089509105,
+        "mom_6_1": 0.06995277627184615,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.0011364075462000072,
+        "volatility": 0.4963510765455941,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.4780259664513632,
+          "z": -0.4207478179828267,
           "weight": 0.4,
-          "contribution": -0.1912103865805453
+          "contribution": -0.16829912719313067
         },
         "mom_6_1": {
-          "z": 0.39680968502355013,
+          "z": 0.4614275683258093,
           "weight": 0.3,
-          "contribution": 0.11904290550706503
+          "contribution": 0.13842827049774278
         },
         "mom_3_0": {
-          "z": 0.5483583266631041,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.08225374899946562
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.4533117311579841,
+          "z": -0.364921317213964,
           "weight": 0.15,
-          "contribution": -0.06799675967369762
+          "contribution": -0.0547381975820946
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-4.1%)"
+        "absolutes Momentum negativ (-0.1%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -749,30 +758,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 9615211960.95398,
+          "value": 9740563849.826532,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.4924114849654941,
+          "value": 0.4963510765455941,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.04134263199116517,
+          "value": -0.0005640571089509105,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-4.1%)"
+          "detail": "absolutes Momentum negativ (-0.1%)"
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 659.1400146484375,
-          "limit": 626.4387493896485,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 626.3133968180747,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -784,42 +793,42 @@
     },
     {
       "ticker": "AVGO",
-      "rank": 21,
-      "score": -0.2314218037100271,
+      "rank": 23,
+      "score": -0.29562828847030964,
       "metrics": {
-        "mom_12_1": -0.09671201863810341,
-        "mom_6_1": -0.07193690194376878,
-        "mom_3_0": 0.02795388155637135,
-        "risk_adj_mom": -0.15904370828714195,
-        "volatility": 0.6080845302191825,
-        "price": 348.1199951171875
+        "mom_12_1": -0.02872742616898749,
+        "mom_6_1": -0.07570244978001772,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.04686000815561226,
+        "volatility": 0.6130478269143644,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.5796268539396687,
+          "z": -0.47227427224752305,
           "weight": 0.4,
-          "contribution": -0.2318507415758675
+          "contribution": -0.18890970889900924
         },
         "mom_6_1": {
-          "z": -0.10861322431532032,
+          "z": -0.14306847427117375,
           "weight": 0.3,
-          "contribution": -0.032583967294596096
+          "contribution": -0.04292054228135212
         },
         "mom_3_0": {
-          "z": 0.7717056807280913,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.11575585210921369
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.5516196463251812,
+          "z": -0.4253202485996555,
           "weight": 0.15,
-          "contribution": -0.08274294694877718
+          "contribution": -0.06379803728994832
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-9.7%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-2.9%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -832,30 +841,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 10611826320.16632,
+          "value": 10697612077.467106,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6080845302191825,
+          "value": 0.6130478269143644,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.09671201863810341,
+          "value": -0.02872742616898749,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-9.7%)"
+          "detail": "absolutes Momentum negativ (-2.9%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 348.1199951171875,
-          "limit": 366.4391618347168,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 366.6872354632047,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -867,42 +876,42 @@
     },
     {
       "ticker": "AMD",
-      "rank": 1,
-      "score": 1.4283411629540952,
+      "rank": 2,
+      "score": 1.3418859864317665,
       "metrics": {
-        "mom_12_1": 1.6432733015078385,
-        "mom_6_1": 0.06950988076697784,
-        "mom_3_0": -0.1898056523008087,
-        "risk_adj_mom": 1.7694088374239731,
-        "volatility": 0.9287131762607383,
-        "price": 408.5
+        "mom_12_1": 1.533731856208028,
+        "mom_6_1": 0.052770582039368685,
+        "mom_3_0": null,
+        "risk_adj_mom": 1.6393698574335518,
+        "volatility": 0.9355618253278726,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 2.6131853379437473,
+          "z": 2.386332117571416,
           "weight": 0.4,
-          "contribution": 1.045274135177499
+          "contribution": 0.9545328470285664
         },
         "mom_6_1": {
-          "z": 0.4700949194389031,
+          "z": 0.3901182943766071,
           "weight": 0.3,
-          "contribution": 0.1410284758316709
+          "contribution": 0.11703548831298213
         },
         "mom_3_0": {
-          "z": -0.3597177445795636,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.05395766168693454
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 1.9733080908790654,
+          "z": 1.8021176739347862,
           "weight": 0.15,
-          "contribution": 0.2959962136318598
+          "contribution": 0.27031765109021794
         }
       },
       "eligible": false,
       "reasons": [
-        "Volatilitaet 93% ueber Limit 90%",
-        "Kurs unter SMA200"
+        "Volatilitaet 94% ueber Limit 90%",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -915,30 +924,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 15938681134.927216,
+          "value": 15794690798.729023,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": false,
-          "value": 0.9287131762607383,
+          "value": 0.9355618253278726,
           "limit": 0.9,
-          "detail": "Volatilitaet 93% ueber Limit 90%"
+          "detail": "Volatilitaet 94% ueber Limit 90%"
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 1.6432733015078385,
+          "value": 1.533731856208028,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 408.5,
-          "limit": 446.8514501953125,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 448.09884444193625,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -950,41 +959,41 @@
     },
     {
       "ticker": "TSM",
-      "rank": 16,
-      "score": 0.0370964819270187,
+      "rank": 12,
+      "score": 0.15380781411626215,
       "metrics": {
-        "mom_12_1": 0.34058817349757975,
-        "mom_6_1": -0.07889035516820808,
-        "mom_3_0": -0.2143171111525073,
-        "risk_adj_mom": 0.5787413813180506,
-        "volatility": 0.5884980485098708,
-        "price": 323.20001220703125
+        "mom_12_1": 0.3760620751382504,
+        "mom_6_1": -0.061128402818123706,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.6347497355176245,
+        "volatility": 0.592457238019296,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.2228037003863075,
+          "z": 0.2683106940423569,
           "weight": 0.4,
-          "contribution": 0.08912148015452301
+          "contribution": 0.10732427761694277
         },
         "mom_6_1": {
-          "z": -0.13706222775731486,
+          "z": -0.08258349235950152,
           "weight": 0.3,
-          "contribution": -0.041118668327194456
+          "contribution": -0.024775047707850457
         },
         "mom_3_0": {
-          "z": -0.487073081184322,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.0730609621776483
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.41436421518225636,
+          "z": 0.4750572280477989,
           "weight": 0.15,
-          "contribution": 0.06215463227733845
+          "contribution": 0.07125858420716982
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -997,30 +1006,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 6139063158.058014,
+          "value": 6077638948.809493,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.5884980485098708,
+          "value": 0.592457238019296,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.34058817349757975,
+          "value": 0.3760620751382504,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 323.20001220703125,
-          "limit": 399.87463882446286,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 400.0494188471655,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1033,41 +1042,41 @@
     {
       "ticker": "ORCL",
       "rank": 36,
-      "score": -1.062903231302681,
+      "score": -0.9184940238780607,
       "metrics": {
-        "mom_12_1": -0.3522217693889309,
-        "mom_6_1": -0.33542376594430556,
-        "mom_3_0": -0.29487237405589317,
-        "risk_adj_mom": -0.5100565969369456,
-        "volatility": 0.6905542865323893,
-        "price": 98.5999984741211
+        "mom_12_1": -0.33133041596366963,
+        "mom_6_1": -0.32962718664381974,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.47717300812294655,
+        "volatility": 0.6943611862435863,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -1.048478307970275,
+          "z": -1.0259033171525582,
           "weight": 0.4,
-          "contribution": -0.41939132318811007
+          "contribution": -0.41036132686102333
         },
         "mom_6_1": {
-          "z": -1.1866299246399372,
+          "z": -1.196902948408014,
           "weight": 0.3,
-          "contribution": -0.35598897739198115
+          "contribution": -0.3590708845224042
         },
         "mom_3_0": {
-          "z": -0.9056178395528997,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.13584267593293495
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.0112016985976986,
+          "z": -0.9937454166308876,
           "weight": 0.15,
-          "contribution": -0.15168025478965477
+          "contribution": -0.14906181249463313
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-35.2%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-33.1%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1080,30 +1089,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 3411836724.8657227,
+          "value": 3471986040.5829983,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6905542865323893,
+          "value": 0.6943611862435863,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.3522217693889309,
+          "value": -0.33133041596366963,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-35.2%)"
+          "detail": "absolutes Momentum negativ (-33.1%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 98.5999984741211,
-          "limit": 148.66982082366943,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 148.6748513456565,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1115,42 +1124,42 @@
     },
     {
       "ticker": "CRM",
-      "rank": 19,
-      "score": -0.14526506730939387,
+      "rank": 15,
+      "score": 0.06197912640857864,
       "metrics": {
-        "mom_12_1": -0.16365385783978226,
-        "mom_6_1": 0.32453829583065885,
-        "mom_3_0": -0.35541009804928636,
-        "risk_adj_mom": -0.4266929434758546,
-        "volatility": 0.3835401085067229,
-        "price": 164.5
+        "mom_12_1": -0.16223282177782639,
+        "mom_6_1": 0.34947271607581487,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.4206139410071961,
+        "volatility": 0.3857048137523592,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.7024627870223068,
+          "z": -0.7165298386275525,
           "weight": 0.4,
-          "contribution": -0.28098511480892274
+          "contribution": -0.286611935451021
         },
         "mom_6_1": {
-          "z": 1.5135051537168676,
+          "z": 1.621486853656779,
           "weight": 0.3,
-          "contribution": 0.45405154611506027
+          "contribution": 0.4864460560970337
         },
         "mom_3_0": {
-          "z": -1.2201565319706411,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.18302347979559616
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.9020534587995683,
+          "z": -0.9190332949162271,
           "weight": 0.15,
-          "contribution": -0.13530801881993523
+          "contribution": -0.13785499423743405
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-16.4%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-16.2%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1163,30 +1172,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1751229778.9224243,
+          "value": 1776827341.771979,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.3835401085067229,
+          "value": 0.3857048137523592,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.16365385783978226,
+          "value": -0.16223282177782639,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-16.4%)"
+          "detail": "absolutes Momentum negativ (-16.2%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 164.5,
-          "limit": 196.91610984802247,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 196.94264382213802,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1199,41 +1208,41 @@
     {
       "ticker": "ADBE",
       "rank": 25,
-      "score": -0.43617338620124085,
+      "score": -0.3608984568014243,
       "metrics": {
-        "mom_12_1": -0.3192934444203507,
-        "mom_6_1": 0.15594103789785985,
-        "mom_3_0": -0.20495815909489146,
-        "risk_adj_mom": -0.8696285594334916,
-        "volatility": 0.3671607158674162,
-        "price": 204.92999267578125
+        "mom_12_1": -0.3180147383046772,
+        "mom_6_1": 0.1724869440647494,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.8673395366573343,
+        "volatility": 0.36665541562913606,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.9880559835973522,
+          "z": -1.001541542308188,
           "weight": 0.4,
-          "contribution": -0.39522239343894094
+          "contribution": -0.4006166169232752
         },
         "mom_6_1": {
-          "z": 0.8237149420874784,
+          "z": 0.8869632689103879,
           "weight": 0.3,
-          "contribution": 0.24711448262624353
+          "contribution": 0.26608898067311637
         },
         "mom_3_0": {
-          "z": -0.4384463349438442,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.06576695024157662
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.4819901676464453,
+          "z": -1.5091388036751032,
           "weight": 0.15,
-          "contribution": -0.2222985251469668
+          "contribution": -0.22637082055126548
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-31.9%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-31.8%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1246,30 +1255,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1165204975.9244537,
+          "value": 1177015637.8152144,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.3671607158674162,
+          "value": 0.36665541562913606,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.3192934444203507,
+          "value": -0.3180147383046772,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-31.9%)"
+          "detail": "absolutes Momentum negativ (-31.8%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 204.92999267578125,
-          "limit": 243.29749961853028,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 243.2091453207198,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1282,41 +1291,41 @@
     {
       "ticker": "NFLX",
       "rank": 35,
-      "score": -0.9757716363555946,
+      "score": -0.894016949350684,
       "metrics": {
-        "mom_12_1": -0.3337230198035056,
-        "mom_6_1": -0.23239867721037133,
-        "mom_3_0": -0.23735560097934394,
-        "risk_adj_mom": -1.0076553513956865,
-        "volatility": 0.33118766187394477,
-        "price": 59.40999984741211
+        "mom_12_1": -0.3470952838336667,
+        "mom_6_1": -0.21049287903804503,
+        "mom_3_0": null,
+        "risk_adj_mom": -1.0440075414252066,
+        "volatility": 0.33246434538186986,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -1.0145337496299838,
+          "z": -1.0547460220704523,
           "weight": 0.4,
-          "contribution": -0.40581349985199355
+          "contribution": -0.42189840882818097
         },
         "mom_6_1": {
-          "z": -0.7651183376054489,
+          "z": -0.7024736070290825,
           "weight": 0.3,
-          "contribution": -0.22953550128163466
+          "contribution": -0.21074208210872472
         },
         "mom_3_0": {
-          "z": -0.6067752435286395,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.09101628652929593
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.6627089912844695,
+          "z": -1.7425097227585227,
           "weight": 0.15,
-          "contribution": -0.24940634869267042
+          "contribution": -0.2613764584137784
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-33.4%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-34.7%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1329,30 +1338,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2328538532.1465874,
+          "value": 2335943939.153772,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.33118766187394477,
+          "value": 0.33246434538186986,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.3337230198035056,
+          "value": -0.3470952838336667,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-33.4%)"
+          "detail": "absolutes Momentum negativ (-34.7%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 59.40999984741211,
-          "limit": 78.39424976348877,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 78.30030128824052,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1364,40 +1373,42 @@
     },
     {
       "ticker": "CSCO",
-      "rank": 14,
-      "score": 0.1874624554140965,
+      "rank": 18,
+      "score": -0.11957396967543127,
       "metrics": {
-        "mom_12_1": 0.3106920173649854,
-        "mom_6_1": -0.14464042400214583,
-        "mom_3_0": 0.08541259288772673,
-        "risk_adj_mom": 0.6775895512869965,
-        "volatility": 0.45852539605261744,
-        "price": 119.01000213623048
+        "mom_12_1": 0.2520642382122258,
+        "mom_6_1": -0.19402912719984833,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.5481022416508495,
+        "volatility": 0.45988543570452134,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.16794529975187503,
+          "z": 0.041449736474740345,
           "weight": 0.4,
-          "contribution": 0.06717811990075001
+          "contribution": 0.01657989458989614
         },
         "mom_6_1": {
-          "z": -0.40606870183464727,
+          "z": -0.6341460014755064,
           "weight": 0.3,
-          "contribution": -0.12182061055039417
+          "contribution": -0.1902438004426519
         },
         "mom_3_0": {
-          "z": 1.0702466026191322,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.1605369903928698
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.543786371139139,
+          "z": 0.3605995745154967,
           "weight": 0.15,
-          "contribution": 0.08156795567087084
+          "contribution": 0.0540899361773245
         }
       },
-      "eligible": true,
-      "reasons": [],
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
       "checks": [
         {
           "rule": "data",
@@ -1409,77 +1420,77 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2631001954.073448,
+          "value": 2668894729.656541,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.45852539605261744,
+          "value": 0.45988543570452134,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.3106920173649854,
+          "value": 0.2520642382122258,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 119.01000213623048,
-          "limit": 104.18824333190918,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 104.31786419279013,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
       "data_reason": null,
-      "selected": true,
+      "selected": false,
       "current_weight": 0.0,
       "target_weight": 0.0,
       "shares": 0.0
     },
     {
       "ticker": "QCOM",
-      "rank": 27,
-      "score": -0.46827169139978553,
+      "rank": 28,
+      "score": -0.425960212193585,
       "metrics": {
-        "mom_12_1": -0.007504576721498513,
-        "mom_6_1": -0.19340563586375425,
-        "mom_3_0": -0.20567749395083013,
-        "risk_adj_mom": -0.012157278591495008,
-        "volatility": 0.6172908406284747,
-        "price": 148.35000610351562
+        "mom_12_1": -0.017518476959106577,
+        "mom_6_1": -0.1899441046884408,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.028175094584230533,
+        "volatility": 0.6217717178103667,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.41593431880139636,
+          "z": -0.45176687458543796,
           "weight": 0.4,
-          "contribution": -0.16637372752055857
+          "contribution": -0.1807067498341752
         },
         "mom_6_1": {
-          "z": -0.6055841994329446,
+          "z": -0.6171924048967873,
           "weight": 0.3,
-          "contribution": -0.1816752598298834
+          "contribution": -0.18515772146903617
         },
         "mom_3_0": {
-          "z": -0.4421838167993257,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.06632757251989886
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.3593008768629647,
+          "z": -0.40063827260249074,
           "weight": 0.15,
-          "contribution": -0.0538951315294447
+          "contribution": -0.06009574089037361
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-0.8%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-1.8%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1492,30 +1503,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1933389381.8473053,
+          "value": 1930578387.768635,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6172908406284747,
+          "value": 0.6217717178103667,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.007504576721498513,
+          "value": -0.017518476959106577,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-0.8%)"
+          "detail": "absolutes Momentum negativ (-1.8%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 148.35000610351562,
-          "limit": 170.43918518066405,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 170.60173364380495,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1527,41 +1538,41 @@
     },
     {
       "ticker": "TXN",
-      "rank": 5,
-      "score": 0.7618091550333127,
+      "rank": 6,
+      "score": 0.6172778118131004,
       "metrics": {
-        "mom_12_1": 0.7575115683069498,
-        "mom_6_1": 0.007253872248626614,
-        "mom_3_0": -0.0011460806370462429,
-        "risk_adj_mom": 1.3263429945642409,
-        "volatility": 0.5711279596691533,
-        "price": 261.8500061035156
+        "mom_12_1": 0.7289805914797995,
+        "mom_6_1": 0.003054829131523329,
+        "mom_3_0": null,
+        "risk_adj_mom": 1.2670420178753818,
+        "volatility": 0.5753405026789706,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.9878435444679392,
+          "z": 0.9139948006800485,
           "weight": 0.4,
-          "contribution": 0.3951374177871757
+          "contribution": 0.3655979202720194
         },
         "mom_6_1": {
-          "z": 0.21538386531137169,
+          "z": 0.18378875370622344,
           "weight": 0.3,
-          "contribution": 0.0646151595934115
+          "contribution": 0.05513662611186703
         },
         "mom_3_0": {
-          "z": 0.6205096420609917,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.09307644630914876
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 1.3932008756238448,
+          "z": 1.310288436194759,
           "weight": 0.15,
-          "contribution": 0.2089801313435767
+          "contribution": 0.19654326542921385
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1574,30 +1585,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2216245850.9269714,
+          "value": 2228179484.9643106,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.5711279596691533,
+          "value": 0.5753405026789706,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.7575115683069498,
+          "value": 0.7289805914797995,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 261.8500061035156,
-          "limit": 268.77681953430175,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 269.08882846544736,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1609,42 +1620,42 @@
     },
     {
       "ticker": "INTU",
-      "rank": 28,
-      "score": -0.4857325441400989,
+      "rank": 29,
+      "score": -0.45026763243213175,
       "metrics": {
-        "mom_12_1": -0.4897034154790013,
-        "mom_6_1": 0.21826512793996433,
-        "mom_3_0": -0.15768924707894094,
-        "risk_adj_mom": -1.0621845153735987,
-        "volatility": 0.46103422559004215,
-        "price": 276.0599975585937
+        "mom_12_1": -0.48352718085962676,
+        "mom_6_1": 0.22714154432414935,
+        "mom_3_0": null,
+        "risk_adj_mom": -1.0504969788640062,
+        "volatility": 0.4602842184110865,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -1.3007523189715635,
+          "z": -1.3043557859935175,
           "weight": 0.4,
-          "contribution": -0.5203009275886255
+          "contribution": -0.521742314397407
         },
         "mom_6_1": {
-          "z": 1.0787045414846876,
+          "z": 1.1137899366659494,
           "weight": 0.3,
-          "contribution": 0.3236113624454063
+          "contribution": 0.3341369809997848
         },
         "mom_3_0": {
-          "z": -0.19284903136617815,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.02892735470492672
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.7341041619463533,
+          "z": -1.7510819935633968,
           "weight": 0.15,
-          "contribution": -0.260115624291953
+          "contribution": -0.2626622990345095
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-49.0%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-48.4%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1657,30 +1668,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1088403479.5191956,
+          "value": 1104746288.4147243,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.46103422559004215,
+          "value": 0.4602842184110865,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.4897034154790013,
+          "value": -0.48352718085962676,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-49.0%)"
+          "detail": "absolutes Momentum negativ (-48.4%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 276.0599975585937,
-          "limit": 335.968836517334,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 335.5767448080245,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1692,41 +1703,41 @@
     },
     {
       "ticker": "AMAT",
-      "rank": 23,
-      "score": -0.30959247833717496,
+      "rank": 21,
+      "score": -0.17558839948893784,
       "metrics": {
-        "mom_12_1": 0.4153777356663393,
-        "mom_6_1": -0.3489751372255293,
-        "mom_3_0": -0.2931171148733862,
-        "risk_adj_mom": 0.5346140928782992,
-        "volatility": 0.7769674260362172,
-        "price": 297.2699890136719
+        "mom_12_1": 0.43443707809952015,
+        "mom_6_1": -0.3472779934920994,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.5547861446860621,
+        "volatility": 0.7830712469312944,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.3600399305735884,
+          "z": 0.37511101732305013,
           "weight": 0.4,
-          "contribution": 0.14401597222943538
+          "contribution": 0.15004440692922005
         },
         "mom_6_1": {
-          "z": -1.2420733130945087,
+          "z": -1.2701570511109925,
           "weight": 0.3,
-          "contribution": -0.3726219939283526
+          "contribution": -0.38104711533329777
         },
         "mom_3_0": {
-          "z": -0.8964979570779618,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.13447469356169425
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.3565882461562436,
+          "z": 0.3694287261009324,
           "weight": 0.15,
-          "contribution": 0.053488236923436544
+          "contribution": 0.05541430891513986
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1739,30 +1750,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2557450089.694519,
+          "value": 2561274699.24477,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.7769674260362172,
+          "value": 0.7830712469312944,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.4153777356663393,
+          "value": 0.43443707809952015,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 297.2699890136719,
-          "limit": 443.40932876586913,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 443.7743896791084,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1774,41 +1785,41 @@
     },
     {
       "ticker": "LRCX",
-      "rank": 26,
-      "score": -0.446985006518385,
+      "rank": 22,
+      "score": -0.25277226568261046,
       "metrics": {
-        "mom_12_1": 0.3898037133456551,
-        "mom_6_1": -0.3978371167414184,
-        "mom_3_0": -0.3541031146171333,
-        "risk_adj_mom": 0.47800401050000174,
-        "volatility": 0.815482098022384,
-        "price": 174.49000549316406
+        "mom_12_1": 0.41160280637864677,
+        "mom_6_1": -0.387233073441303,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.5006488863532184,
+        "volatility": 0.8221386636387169,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.3131124942811199,
+          "z": 0.33333444382486144,
           "weight": 0.4,
-          "contribution": 0.125244997712448
+          "contribution": 0.13333377752994457
         },
         "mom_6_1": {
-          "z": -1.4419847209320564,
+          "z": -1.4359779994258817,
           "weight": 0.3,
-          "contribution": -0.4325954162796169
+          "contribution": -0.4307933998277645
         },
         "mom_3_0": {
-          "z": -1.2133657768407333,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.18200486652611
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.28246852383262644,
+          "z": 0.29791571076806317,
           "weight": 0.15,
-          "contribution": 0.04237027857489396
+          "contribution": 0.04468735661520947
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1821,30 +1832,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2557311411.7188263,
+          "value": 2555726322.2388015,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.815482098022384,
+          "value": 0.8221386636387169,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.3898037133456551,
+          "value": 0.41160280637864677,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 174.49000549316406,
-          "limit": 279.3509511566162,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 279.59919892124196,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1857,40 +1868,40 @@
     {
       "ticker": "KLAC",
       "rank": 24,
-      "score": -0.4212411000175838,
+      "score": -0.33726994250535475,
       "metrics": {
-        "mom_12_1": 0.26694123991713203,
-        "mom_6_1": -0.38586002443255474,
-        "mom_3_0": -0.19352095167030903,
-        "risk_adj_mom": 0.35616235311062777,
-        "volatility": 0.7494931386928962,
-        "price": 135.3000030517578
+        "mom_12_1": 0.28053133584560963,
+        "mom_6_1": -0.3574677811126926,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.3712675500508402,
+        "volatility": 0.7556042422969488,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.0876641536855577,
+          "z": 0.09353187910222091,
           "weight": 0.4,
-          "contribution": 0.03506566147422308
+          "contribution": 0.037412751640888364
         },
         "mom_6_1": {
-          "z": -1.3929822570739028,
+          "z": -1.3124465484295373,
           "weight": 0.3,
-          "contribution": -0.4178946771221708
+          "contribution": -0.39373396452886117
         },
         "mom_3_0": {
-          "z": -0.37902149980086375,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.05685322497012956
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.12294093733662344,
+          "z": 0.12700846921745365,
           "weight": 0.15,
-          "contribution": 0.018441140600493514
+          "contribution": 0.019051270382618047
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1903,30 +1914,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1759476026.6337967,
+          "value": 1769140879.7464874,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.7494931386928962,
+          "value": 0.7556042422969488,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.26694123991713203,
+          "value": 0.28053133584560963,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 135.3000030517578,
-          "limit": 181.00896717071532,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 181.15024321282928,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -1938,15 +1949,15 @@
     },
     {
       "ticker": "MU",
-      "rank": 2,
-      "score": 1.2492491110627018,
+      "rank": 1,
+      "score": 1.3658152112760635,
       "metrics": {
-        "mom_12_1": 2.092729097440662,
-        "mom_6_1": -0.2659045564436797,
-        "mom_3_0": -0.20249414839628843,
-        "risk_adj_mom": 2.2162638899933405,
-        "volatility": 0.9442598902096222,
-        "price": 739.6500244140625
+        "mom_12_1": 2.2312928199643425,
+        "mom_6_1": -0.23728182588729219,
+        "mom_3_0": null,
+        "risk_adj_mom": 2.3438758284388905,
+        "volatility": 0.9519671617802669,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
@@ -1955,25 +1966,25 @@
           "contribution": 1.2000000000000002
         },
         "mom_6_1": {
-          "z": -0.9022025809113795,
+          "z": -0.8136526755366872,
           "weight": 0.3,
-          "contribution": -0.27066077427341384
+          "contribution": -0.24409580266100614
         },
         "mom_3_0": {
-          "z": -0.42564395896871665,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.0638465938453075
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 2.5583765278761534,
+          "z": 2.7327400929137973,
           "weight": 0.15,
-          "contribution": 0.383756479181423
+          "contribution": 0.4099110139370696
         }
       },
       "eligible": false,
       "reasons": [
-        "Volatilitaet 94% ueber Limit 90%",
-        "Kurs unter SMA200"
+        "Volatilitaet 95% ueber Limit 90%",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -1986,30 +1997,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 26832162725.738525,
+          "value": 27228025074.860584,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": false,
-          "value": 0.9442598902096222,
+          "value": 0.9519671617802669,
           "limit": 0.9,
-          "detail": "Volatilitaet 94% ueber Limit 90%"
+          "detail": "Volatilitaet 95% ueber Limit 90%"
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 2.092729097440662,
+          "value": 2.2312928199643425,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 739.6500244140625,
-          "limit": 794.1547410583496,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 796.0732616635423,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2022,39 +2033,41 @@
     {
       "ticker": "PANW",
       "rank": 4,
-      "score": 0.9343165457392792,
+      "score": 0.719741605264399,
       "metrics": {
-        "mom_12_1": 0.6949989631622402,
-        "mom_6_1": 0.13397059806150002,
-        "mom_3_0": 0.1467381403990855,
-        "risk_adj_mom": 1.059548107178872,
-        "volatility": 0.6559390351918312,
-        "price": 430.1300048828125
+        "mom_12_1": 0.6810474522940959,
+        "mom_6_1": 0.15126830032568428,
+        "mom_3_0": null,
+        "risk_adj_mom": 1.0298825487068843,
+        "volatility": 0.6612865254870236,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.8731351009302191,
+          "z": 0.8262984494817777,
           "weight": 0.4,
-          "contribution": 0.3492540403720876
+          "contribution": 0.33051937979271107
         },
         "mom_6_1": {
-          "z": 0.7338262064690497,
+          "z": 0.7989019853078831,
           "weight": 0.3,
-          "contribution": 0.22014786194071492
+          "contribution": 0.23967059559236492
         },
         "mom_3_0": {
-          "z": 1.3888786266464976,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.20833179399697463
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 1.0438856628633473,
+          "z": 0.9970108658621537,
           "weight": 0.15,
-          "contribution": 0.1565828494295021
+          "contribution": 0.14955162987932305
         }
       },
-      "eligible": true,
-      "reasons": [],
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
       "checks": [
         {
           "rule": "data",
@@ -2066,35 +2079,35 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 3848916587.800598,
+          "value": 3965002267.5289755,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6559390351918312,
+          "value": 0.6612865254870236,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.6949989631622402,
+          "value": 0.6810474522940959,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 430.1300048828125,
-          "limit": 301.0079000854492,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 301.765980016047,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
       "data_reason": null,
-      "selected": true,
+      "selected": false,
       "current_weight": 0.0,
       "target_weight": 0.0,
       "shares": 0.0
@@ -2102,39 +2115,41 @@
     {
       "ticker": "SNOW",
       "rank": 8,
-      "score": 0.5093355288177073,
+      "score": 0.4681864981094636,
       "metrics": {
-        "mom_12_1": 0.3545871826583866,
-        "mom_6_1": 0.2405515978128434,
-        "mom_3_0": -0.1389559828973821,
-        "risk_adj_mom": 0.63549332604781,
-        "volatility": 0.5579715287705634,
-        "price": 278.1000061035156
+        "mom_12_1": 0.3352911934105667,
+        "mom_6_1": 0.2210472937931458,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.598873611693089,
+        "volatility": 0.5598697068362346,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.24849139246359636,
+          "z": 0.1937180922767601,
           "weight": 0.4,
-          "contribution": 0.09939655698543855
+          "contribution": 0.07748723691070404
         },
         "mom_6_1": {
-          "z": 1.169886266256349,
+          "z": 1.0884976733641545,
           "weight": 0.3,
-          "contribution": 0.3509658798769047
+          "contribution": 0.3265493020092463
         },
         "mom_3_0": {
-          "z": -0.09551573186805536,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.014327359780208302
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.48866967823714935,
+          "z": 0.4276663945967552,
           "weight": 0.15,
-          "contribution": 0.0733004517355724
+          "contribution": 0.06414995918951327
         }
       },
-      "eligible": true,
-      "reasons": [],
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
       "checks": [
         {
           "rule": "data",
@@ -2146,77 +2161,77 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2000749983.3209229,
+          "value": 2069130595.8447907,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.5579715287705634,
+          "value": 0.5598697068362346,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.3545871826583866,
+          "value": 0.3352911934105667,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 278.1000061035156,
-          "limit": 253.83584999084474,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 254.25547736853213,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
       "data_reason": null,
-      "selected": true,
+      "selected": false,
       "current_weight": 0.0,
       "target_weight": 0.0,
       "shares": 0.0
     },
     {
       "ticker": "NOW",
-      "rank": 34,
-      "score": -0.8846185108834382,
+      "rank": 33,
+      "score": -0.5776902942429225,
       "metrics": {
-        "mom_12_1": -0.41982038395425303,
-        "mom_6_1": -0.03350934049580734,
-        "mom_3_0": -0.45038758831333703,
-        "risk_adj_mom": -0.6193634846744634,
-        "volatility": 0.6778255327320596,
-        "price": 77.98999786376953
+        "mom_12_1": -0.4090005092378066,
+        "mom_6_1": 0.009079227793553413,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.598619178509278,
+        "volatility": 0.6832399026311308,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -1.17251940086897,
+          "z": -1.16800508417813,
           "weight": 0.4,
-          "contribution": -0.46900776034758807
+          "contribution": -0.467202033671252
         },
         "mom_6_1": {
-          "z": 0.04860733827624958,
+          "z": 0.20879111887317617,
           "weight": 0.3,
-          "contribution": 0.014582201482874873
+          "contribution": 0.06263733566195284
         },
         "mom_3_0": {
-          "z": -1.7136355335933913,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.2570453300390087
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.1543174798647755,
+          "z": -1.1541706415574886,
           "weight": 0.15,
-          "contribution": -0.1731476219797163
+          "contribution": -0.17312559623362328
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-42.0%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-40.9%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2229,30 +2244,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1642754107.015686,
+          "value": 1662873777.4942098,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6778255327320596,
+          "value": 0.6832399026311308,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.41982038395425303,
+          "value": -0.4090005092378066,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-42.0%)"
+          "detail": "absolutes Momentum negativ (-40.9%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 77.98999786376953,
-          "limit": 111.8806001663208,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 111.89296500047847,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2264,41 +2279,42 @@
     },
     {
       "ticker": "SHOP",
-      "rank": 9,
-      "score": 0.40206599491717415,
+      "rank": 13,
+      "score": 0.09101180588396156,
       "metrics": {
-        "mom_12_1": -0.10907436249288693,
-        "mom_6_1": 0.304827109669378,
-        "mom_3_0": 0.26466960538769446,
-        "risk_adj_mom": -0.18128238807926894,
-        "volatility": 0.6016820698831055,
-        "price": 164.22999572753906
+        "mom_12_1": -0.10414766946372411,
+        "mom_6_1": 0.29903728673592433,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.17170575665527849,
+        "volatility": 0.6065473370983946,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.6023113224365049,
+          "z": -0.6102598132697757,
           "weight": 0.4,
-          "contribution": -0.24092452897460195
+          "contribution": -0.2441039253079103
         },
         "mom_6_1": {
-          "z": 1.4328598132150923,
+          "z": 1.4121705231065271,
           "weight": 0.3,
-          "contribution": 0.42985794396452764
+          "contribution": 0.42365115693195815
         },
         "mom_3_0": {
-          "z": 2.0016206715319975,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.3002431007297996
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.5807368053503411,
+          "z": -0.5902361716005753,
           "weight": 0.15,
-          "contribution": -0.08711052080255116
+          "contribution": -0.08853542574008628
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-10.9%)"
+        "absolutes Momentum negativ (-10.4%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2311,30 +2327,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1863775399.2485046,
+          "value": 1909962637.8557708,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6016820698831055,
+          "value": 0.6065473370983946,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.10907436249288693,
+          "value": -0.10414766946372411,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-10.9%)"
+          "detail": "absolutes Momentum negativ (-10.4%)"
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 164.22999572753906,
-          "limit": 132.46799991607665,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 132.53376877367796,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2346,42 +2362,42 @@
     },
     {
       "ticker": "UBER",
-      "rank": 30,
-      "score": -0.526145075691162,
+      "rank": 31,
+      "score": -0.495410166855055,
       "metrics": {
-        "mom_12_1": -0.1910112269251898,
-        "mom_6_1": -0.05120104057193753,
-        "mom_3_0": -0.1567968740737623,
-        "risk_adj_mom": -0.7037232399466159,
-        "volatility": 0.27142947125020317,
-        "price": 60.22999954223633
+        "mom_12_1": -0.1811772771514919,
+        "mom_6_1": -0.04860064926407848,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.6623676786290575,
+        "volatility": 0.27352976752501795,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.752662602240528,
+          "z": -0.7511897761975177,
           "weight": 0.4,
-          "contribution": -0.3010650408962112
+          "contribution": -0.3004759104790071
         },
         "mom_6_1": {
-          "z": -0.023775579982490594,
+          "z": -0.030591005365906806,
           "weight": 0.3,
-          "contribution": -0.007132673994747178
+          "contribution": -0.00917730160977204
         },
         "mom_3_0": {
-          "z": -0.18821248708135482,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.028231873062203223
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -1.2647699182533363,
+          "z": -1.238379698441839,
           "weight": 0.15,
-          "contribution": -0.18971548773800043
+          "contribution": -0.18575695476627582
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-19.1%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-18.1%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2394,30 +2410,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1331602416.6093445,
+          "value": 1348036105.6473582,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.27142947125020317,
+          "value": 0.27352976752501795,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.1910112269251898,
+          "value": -0.1811772771514919,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-19.1%)"
+          "detail": "absolutes Momentum negativ (-18.1%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 60.22999954223633,
-          "limit": 71.7477498626709,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 71.72663304314541,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2429,42 +2445,42 @@
     },
     {
       "ticker": "ARM",
-      "rank": 31,
-      "score": -0.54867041550813,
+      "rank": 27,
+      "score": -0.3926387627080659,
       "metrics": {
-        "mom_12_1": 0.46745996529281153,
-        "mom_6_1": -0.5157435348669721,
-        "mom_3_0": -0.37187283320370024,
-        "risk_adj_mom": 0.47741296947428424,
-        "volatility": 0.9791522124075667,
-        "price": 151.89999389648438
+        "mom_12_1": 0.45564977972155996,
+        "mom_6_1": -0.5192763775047702,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.4617890044596387,
+        "volatility": 0.9867055631927344,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.4556089999252337,
+          "z": 0.4139208378963159,
           "weight": 0.4,
-          "contribution": 0.18224359997009348
+          "contribution": 0.16556833515852637
         },
         "mom_6_1": {
-          "z": -1.9243810191192219,
+          "z": -1.983982056138371,
           "weight": 0.3,
-          "contribution": -0.5773143057357666
+          "contribution": -0.5951946168415113
         },
         "mom_3_0": {
-          "z": -1.3056927372903862,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.19585391059355792
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.2816946723406731,
+          "z": 0.24658345983279364,
           "weight": 0.15,
-          "contribution": 0.04225420085110096
+          "contribution": 0.036987518974919045
         }
       },
       "eligible": false,
       "reasons": [
-        "Volatilitaet 98% ueber Limit 90%",
-        "Kurs unter SMA200"
+        "Volatilitaet 99% ueber Limit 90%",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2477,30 +2493,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 958543500.1281738,
+          "value": 961603396.6705322,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": false,
-          "value": 0.9791522124075667,
+          "value": 0.9867055631927344,
           "limit": 0.9,
-          "detail": "Volatilitaet 98% ueber Limit 90%"
+          "detail": "Volatilitaet 99% ueber Limit 90%"
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.46745996529281153,
+          "value": 0.45564977972155996,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 151.89999389648438,
-          "limit": 237.37057487487792,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 237.9384169458744,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2512,42 +2528,42 @@
     },
     {
       "ticker": "MRVL",
-      "rank": 18,
-      "score": -0.10720560597806156,
+      "rank": 14,
+      "score": 0.09004785466625355,
       "metrics": {
-        "mom_12_1": 0.8419692094606444,
-        "mom_6_1": -0.4673449495357862,
-        "mom_3_0": -0.334496040487515,
-        "risk_adj_mom": 0.8748029872466836,
-        "volatility": 0.9624672317485119,
-        "price": 147.50999450683594
+        "mom_12_1": 0.8598167233598062,
+        "mom_6_1": -0.43720920066180113,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.8894084170635599,
+        "volatility": 0.9667287905803134,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 1.142820361370402,
+          "z": 1.153366800212983,
           "weight": 0.4,
-          "contribution": 0.4571281445481608
+          "contribution": 0.4613467200851933
         },
         "mom_6_1": {
-          "z": -1.7263655185855855,
+          "z": -1.6433881414990361,
           "weight": 0.3,
-          "contribution": -0.5179096555756756
+          "contribution": -0.4930164424497108
         },
         "mom_3_0": {
-          "z": -1.111492382004467,
+          "z": null,
           "weight": 0.15,
-          "contribution": -0.16672385730067005
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.8019984156674885,
+          "z": 0.811450513538474,
           "weight": 0.15,
-          "contribution": 0.12029976235012327
+          "contribution": 0.12171757703077109
         }
       },
       "eligible": false,
       "reasons": [
-        "Volatilitaet 96% ueber Limit 90%",
-        "Kurs unter SMA200"
+        "Volatilitaet 97% ueber Limit 90%",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2560,30 +2576,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 4189483314.093094,
+          "value": 4232700755.702049,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": false,
-          "value": 0.9624672317485119,
+          "value": 0.9667287905803134,
           "limit": 0.9,
-          "detail": "Volatilitaet 96% ueber Limit 90%"
+          "detail": "Volatilitaet 97% ueber Limit 90%"
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.8419692094606444,
+          "value": 0.8598167233598062,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 147.50999450683594,
-          "limit": 193.55840995788574,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 194.12512586584043,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2595,41 +2611,41 @@
     },
     {
       "ticker": "ADI",
-      "rank": 11,
-      "score": 0.2878417199613358,
+      "rank": 10,
+      "score": 0.2291607363945091,
       "metrics": {
-        "mom_12_1": 0.45718064038246986,
-        "mom_6_1": -0.03985911731220659,
-        "mom_3_0": -0.09267986573149878,
-        "risk_adj_mom": 0.6931097748444038,
-        "volatility": 0.6596078384338214,
-        "price": 326.8299865722656
+        "mom_12_1": 0.43752412054155654,
+        "mom_6_1": -0.040426633014897684,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.657959052185292,
+        "volatility": 0.6649716560451585,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.4367467983203851,
+          "z": 0.3807589336239615,
           "weight": 0.4,
-          "contribution": 0.17469871932815406
+          "contribution": 0.15230357344958462
         },
         "mom_6_1": {
-          "z": 0.02262818566316701,
+          "z": 0.00333266911312501,
           "weight": 0.3,
-          "contribution": 0.006788455698950102
+          "contribution": 0.000999800733937503
         },
         "mom_3_0": {
-          "z": 0.14492326093444372,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.021738489140166555
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.5641070386271005,
+          "z": 0.5057157480732466,
           "weight": 0.15,
-          "contribution": 0.08461605579406507
+          "contribution": 0.07585736221098699
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2642,30 +2658,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1993268598.4547424,
+          "value": 2009163296.2583842,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6596078384338214,
+          "value": 0.6649716560451585,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.45718064038246986,
+          "value": 0.43752412054155654,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 326.8299865722656,
-          "limit": 376.08681060791014,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 376.2270044681415,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2677,41 +2693,41 @@
     },
     {
       "ticker": "SNPS",
-      "rank": 15,
-      "score": 0.10864669877959465,
+      "rank": 19,
+      "score": -0.14674906615783373,
       "metrics": {
-        "mom_12_1": -0.03052844786089204,
-        "mom_6_1": 0.018288651501592756,
-        "mom_3_0": 0.2334783049656255,
-        "risk_adj_mom": -0.054308615130024475,
-        "volatility": 0.5621290063795865,
-        "price": 453.5499877929688
+        "mom_12_1": 0.004967435565431888,
+        "mom_6_1": 0.015210328850416177,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.00880230913920834,
+        "volatility": 0.5643332319817442,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.45818231688912886,
+          "z": -0.410627643663678,
           "weight": 0.4,
-          "contribution": -0.18327292675565154
+          "contribution": -0.1642510574654712
         },
         "mom_6_1": {
-          "z": 0.260530997652166,
+          "z": 0.23423631865142536,
           "weight": 0.3,
-          "contribution": 0.07815929929564978
+          "contribution": 0.07027089559542761
         },
         "mom_3_0": {
-          "z": 1.8395585687242137,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.27593378530863205
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.41448972712690435,
+          "z": -0.3517926952519343,
           "weight": 0.15,
-          "contribution": -0.06217345906903565
+          "contribution": -0.052768904287790144
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-3.1%)"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2724,30 +2740,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 871902053.6123657,
+          "value": 883848713.8352244,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.5621290063795865,
+          "value": 0.5643332319817442,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
-          "ok": false,
-          "value": -0.03052844786089204,
+          "ok": true,
+          "value": 0.004967435565431888,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-3.1%)"
+          "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 453.5499877929688,
-          "limit": 440.4155514526367,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 440.4947250596243,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2759,42 +2775,42 @@
     },
     {
       "ticker": "CDNS",
-      "rank": 20,
-      "score": -0.1698282031227489,
+      "rank": 26,
+      "score": -0.37995493475775194,
       "metrics": {
-        "mom_12_1": -0.006290389642055527,
-        "mom_6_1": -0.15508236419716415,
-        "mom_3_0": 0.11600233526984871,
-        "risk_adj_mom": -0.013129388527198945,
-        "volatility": 0.479107585933976,
-        "price": 305.739990234375
+        "mom_12_1": -0.0006496858309666953,
+        "mom_6_1": -0.16717802067169518,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.0013496736701769558,
+        "volatility": 0.4813651220457719,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.41370632798699813,
+          "z": -0.42090448050495904,
           "weight": 0.4,
-          "contribution": -0.16548253119479928
+          "contribution": -0.16836179220198363
         },
         "mom_6_1": {
-          "z": -0.44879032272728386,
+          "z": -0.52270895884005,
           "weight": 0.3,
-          "contribution": -0.13463709681818514
+          "contribution": -0.15681268765201498
         },
         "mom_3_0": {
-          "z": 1.229183162099272,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.1843774743148908
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.36057366283103515,
+          "z": -0.36520303269168874,
           "weight": 0.15,
-          "contribution": -0.05408604942465527
+          "contribution": -0.05478045490375331
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-0.6%)",
-        "Kurs unter SMA200"
+        "absolutes Momentum negativ (-0.1%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2807,30 +2823,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 668413496.38031,
+          "value": 671550864.0535053,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.479107585933976,
+          "value": 0.4813651220457719,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.006290389642055527,
+          "value": -0.0006496858309666953,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-0.6%)"
+          "detail": "absolutes Momentum negativ (-0.1%)"
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 305.739990234375,
-          "limit": 329.2701010131836,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 329.4003025994229,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -2843,120 +2859,40 @@
     {
       "ticker": "CRWD",
       "rank": 3,
-      "score": 1.087124030881433,
+      "score": 1.0603996454915345,
       "metrics": {
-        "mom_12_1": 0.7762579679379444,
-        "mom_6_1": 0.3269833255480643,
-        "mom_3_0": -0.06247683950710503,
-        "risk_adj_mom": 1.1578905476376717,
-        "volatility": 0.6704070341723283,
-        "price": 227.33999633789065
+        "mom_12_1": 0.7957129930532882,
+        "mom_6_1": 0.33400052314052475,
+        "mom_3_0": null,
+        "risk_adj_mom": 1.1774094552340102,
+        "volatility": 0.6758167173841323,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 1.0222425319782122,
+          "z": 1.0360854507837278,
           "weight": 0.4,
-          "contribution": 0.40889701279128493
+          "contribution": 0.41443418031349116
         },
         "mom_6_1": {
-          "z": 1.5235086234463782,
+          "z": 1.5572744003641688,
           "weight": 0.3,
-          "contribution": 0.45705258703391344
+          "contribution": 0.4671823201092506
         },
         "mom_3_0": {
-          "z": 0.30185054113276033,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.045277581169914045
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 1.1726456659088034,
+          "z": 1.1918876337919517,
           "weight": 0.15,
-          "contribution": 0.1758968498863205
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "checks": [
-        {
-          "rule": "data",
-          "ok": true,
-          "value": null,
-          "limit": null,
-          "detail": null
-        },
-        {
-          "rule": "liquidity",
-          "ok": true,
-          "value": 3165237632.3326874,
-          "limit": 50000000.0,
-          "detail": null
-        },
-        {
-          "rule": "volatility",
-          "ok": true,
-          "value": 0.6704070341723283,
-          "limit": 0.9,
-          "detail": null
-        },
-        {
-          "rule": "abs_momentum",
-          "ok": true,
-          "value": 0.7762579679379444,
-          "limit": 0.0,
-          "detail": null
-        },
-        {
-          "rule": "sma",
-          "ok": true,
-          "value": 227.33999633789065,
-          "limit": 186.4525748062134,
-          "detail": null
-        }
-      ],
-      "data_ok": true,
-      "data_reason": null,
-      "selected": true,
-      "current_weight": 0.0,
-      "target_weight": 0.0,
-      "shares": 0.0
-    },
-    {
-      "ticker": "DDOG",
-      "rank": 22,
-      "score": -0.27226140761598533,
-      "metrics": {
-        "mom_12_1": 0.2305537973620515,
-        "mom_6_1": -0.20863181770155736,
-        "mom_3_0": -0.23567986826563547,
-        "risk_adj_mom": 0.3104071753525088,
-        "volatility": 0.7427463527549802,
-        "price": 176.0
-      },
-      "signals": {
-        "mom_12_1": {
-          "z": 0.020894469553065103,
-          "weight": 0.4,
-          "contribution": 0.008357787821226042
-        },
-        "mom_6_1": {
-          "z": -0.6678798222739287,
-          "weight": 0.3,
-          "contribution": -0.2003639466821786
-        },
-        "mom_3_0": {
-          "z": -0.598068560458278,
-          "weight": 0.15,
-          "contribution": -0.08971028406874171
-        },
-        "risk_adj_mom": {
-          "z": 0.06303356875805963,
-          "weight": 0.15,
-          "contribution": 0.009455035313708943
+          "contribution": 0.17878314506879275
         }
       },
       "eligible": false,
       "reasons": [
-        "Kurs unter SMA200"
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -2969,30 +2905,112 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1032670965.4071808,
+          "value": 3257346820.1550937,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.7427463527549802,
+          "value": 0.6758167173841323,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.2305537973620515,
+          "value": 0.7957129930532882,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
           "ok": false,
-          "value": 176.0,
-          "limit": 206.92060024261474,
-          "detail": "Kurs unter SMA200"
+          "value": null,
+          "limit": 186.9060299743959,
+          "detail": "SMA200 nicht berechenbar"
+        }
+      ],
+      "data_ok": true,
+      "data_reason": null,
+      "selected": false,
+      "current_weight": 0.0,
+      "target_weight": 0.0,
+      "shares": 0.0
+    },
+    {
+      "ticker": "DDOG",
+      "rank": 20,
+      "score": -0.1635537816152442,
+      "metrics": {
+        "mom_12_1": 0.2613698880966393,
+        "mom_6_1": -0.20315000140300865,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.34908548101925374,
+        "volatility": 0.7487274673627102,
+        "price": null
+      },
+      "signals": {
+        "mom_12_1": {
+          "z": 0.05847494188075462,
+          "weight": 0.4,
+          "contribution": 0.02338997675230185
+        },
+        "mom_6_1": {
+          "z": -0.6719993110359344,
+          "weight": 0.3,
+          "contribution": -0.2015997933107803
+        },
+        "mom_3_0": {
+          "z": null,
+          "weight": 0.15,
+          "contribution": null
+        },
+        "risk_adj_mom": {
+          "z": 0.09770689962156161,
+          "weight": 0.15,
+          "contribution": 0.01465603494323424
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
+      "checks": [
+        {
+          "rule": "data",
+          "ok": true,
+          "value": null,
+          "limit": null,
+          "detail": null
+        },
+        {
+          "rule": "liquidity",
+          "ok": true,
+          "value": 1056563226.9526432,
+          "limit": 50000000.0,
+          "detail": null
+        },
+        {
+          "rule": "volatility",
+          "ok": true,
+          "value": 0.7487274673627102,
+          "limit": 0.9,
+          "detail": null
+        },
+        {
+          "rule": "abs_momentum",
+          "ok": true,
+          "value": 0.2613698880966393,
+          "limit": 0.0,
+          "detail": null
+        },
+        {
+          "rule": "sma",
+          "ok": false,
+          "value": null,
+          "limit": 207.40206054227437,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -3004,40 +3022,42 @@
     },
     {
       "ticker": "ANET",
-      "rank": 6,
-      "score": 0.747367106836296,
+      "rank": 5,
+      "score": 0.6423859719766076,
       "metrics": {
-        "mom_12_1": 0.5375400388514955,
-        "mom_6_1": 0.2220120016438234,
-        "mom_3_0": -0.018720186055315224,
-        "risk_adj_mom": 0.8024784871544606,
-        "volatility": 0.6698497809674369,
-        "price": 189.22999572753903
+        "mom_12_1": 0.5813561230201318,
+        "mom_6_1": 0.17427533918588134,
+        "mom_3_0": null,
+        "risk_adj_mom": 0.8631129559636709,
+        "volatility": 0.6735574052078087,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": 0.5842034832669009,
+          "z": 0.6439076031497365,
           "weight": 0.4,
-          "contribution": 0.23368139330676035
+          "contribution": 0.2575630412598946
         },
         "mom_6_1": {
-          "z": 1.0940343092212643,
+          "z": 0.8943854383898343,
           "weight": 0.3,
-          "contribution": 0.3282102927663793
+          "contribution": 0.26831563151695026
         },
         "mom_3_0": {
-          "z": 0.5291990381262097,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.07937985571893146
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": 0.7073037669614991,
+          "z": 0.7767153279984186,
           "weight": 0.15,
-          "contribution": 0.10609556504422486
+          "contribution": 0.11650729919976278
         }
       },
-      "eligible": true,
-      "reasons": [],
+      "eligible": false,
+      "reasons": [
+        "SMA200 nicht berechenbar"
+      ],
       "checks": [
         {
           "rule": "data",
@@ -3049,77 +3069,78 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 1424569555.1352692,
+          "value": 1422922835.7603374,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.6698497809674369,
+          "value": 0.6735574052078087,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": true,
-          "value": 0.5375400388514955,
+          "value": 0.5813561230201318,
           "limit": 0.0,
           "detail": null
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 189.22999572753903,
-          "limit": 172.3830001449585,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 172.59949761778864,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
       "data_reason": null,
-      "selected": true,
+      "selected": false,
       "current_weight": 0.0,
       "target_weight": 0.0,
       "shares": 0.0
     },
     {
       "ticker": "APP",
-      "rank": 32,
-      "score": -0.553991510552562,
+      "rank": 34,
+      "score": -0.7968243636108471,
       "metrics": {
-        "mom_12_1": -0.45091912828807346,
-        "mom_6_1": -0.24417309114260155,
-        "mom_3_0": 0.303113509354928,
-        "risk_adj_mom": -0.4932272811602184,
-        "volatility": 0.9142217908696707,
-        "price": 431.9299926757813
+        "mom_12_1": -0.390012947458364,
+        "mom_6_1": -0.20593944796119246,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.4235918234081495,
+        "volatility": 0.9207282244505679,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -1.2295845087820407,
+          "z": -1.1332662810349072,
           "weight": 0.4,
-          "contribution": -0.4918338035128163
+          "contribution": -0.4533065124139629
         },
         "mom_6_1": {
-          "z": -0.8132915735032854,
+          "z": -0.68357602854319,
           "weight": 0.3,
-          "contribution": -0.24398747205098562
+          "contribution": -0.20507280856295698
         },
         "mom_3_0": {
-          "z": 2.2013654668038933,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.330204820020584
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.9891670333956268,
+          "z": -0.9229669508928479,
           "weight": 0.15,
-          "contribution": -0.14837505500934403
+          "contribution": -0.13844504263392718
         }
       },
       "eligible": false,
       "reasons": [
-        "Volatilitaet 91% ueber Limit 90%",
-        "absolutes Momentum negativ (-45.1%)"
+        "Volatilitaet 92% ueber Limit 90%",
+        "absolutes Momentum negativ (-39.0%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -3132,30 +3153,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 2034202028.2951355,
+          "value": 2041870366.1237214,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": false,
-          "value": 0.9142217908696707,
+          "value": 0.9207282244505679,
           "limit": 0.9,
-          "detail": "Volatilitaet 91% ueber Limit 90%"
+          "detail": "Volatilitaet 92% ueber Limit 90%"
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.45091912828807346,
+          "value": -0.390012947458364,
           "limit": 0.0,
-          "detail": "absolutes Momentum negativ (-45.1%)"
+          "detail": "absolutes Momentum negativ (-39.0%)"
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 431.9299926757813,
-          "limit": 404.14360069274903,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 403.9986941083592,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
@@ -3167,41 +3188,42 @@
     },
     {
       "ticker": "PLTR",
-      "rank": 13,
-      "score": 0.19499367350281482,
+      "rank": 16,
+      "score": 0.06063536908953025,
       "metrics": {
-        "mom_12_1": -0.08510180242316479,
-        "mom_6_1": 0.2736990073462158,
-        "mom_3_0": 0.01929764648915211,
-        "risk_adj_mom": -0.15698180029784572,
-        "volatility": 0.5421125395536227,
-        "price": 175.88999938964844
+        "mom_12_1": -0.08487226240361534,
+        "mom_6_1": 0.26071298681549004,
+        "mom_3_0": null,
+        "risk_adj_mom": -0.15538797906295207,
+        "volatility": 0.5461958055920862,
+        "price": null
       },
       "signals": {
         "mom_12_1": {
-          "z": -0.5583225133499738,
+          "z": -0.5749943811334826,
           "weight": 0.4,
-          "contribution": -0.22332900533998956
+          "contribution": -0.22999775245339305
         },
         "mom_6_1": {
-          "z": 1.3055038849373395,
+          "z": 1.2531176125782546,
           "weight": 0.3,
-          "contribution": 0.3916511654812018
+          "contribution": 0.37593528377347635
         },
         "mom_3_0": {
-          "z": 0.7267300741195428,
+          "z": null,
           "weight": 0.15,
-          "contribution": 0.10900951111793142
+          "contribution": null
         },
         "risk_adj_mom": {
-          "z": -0.5489199850421926,
+          "z": -0.5686810815370203,
           "weight": 0.15,
-          "contribution": -0.0823379977563289
+          "contribution": -0.08530216223055305
         }
       },
       "eligible": false,
       "reasons": [
-        "absolutes Momentum negativ (-8.5%)"
+        "absolutes Momentum negativ (-8.5%)",
+        "SMA200 nicht berechenbar"
       ],
       "checks": [
         {
@@ -3214,30 +3236,30 @@
         {
           "rule": "liquidity",
           "ok": true,
-          "value": 3409563335.2220154,
+          "value": 3439596115.0656447,
           "limit": 50000000.0,
           "detail": null
         },
         {
           "rule": "volatility",
           "ok": true,
-          "value": 0.5421125395536227,
+          "value": 0.5461958055920862,
           "limit": 0.9,
           "detail": null
         },
         {
           "rule": "abs_momentum",
           "ok": false,
-          "value": -0.08510180242316479,
+          "value": -0.08487226240361534,
           "limit": 0.0,
           "detail": "absolutes Momentum negativ (-8.5%)"
         },
         {
           "rule": "sma",
-          "ok": true,
-          "value": 175.88999938964844,
-          "limit": 157.04747440338136,
-          "detail": null
+          "ok": false,
+          "value": null,
+          "limit": 157.10716021360466,
+          "detail": "SMA200 nicht berechenbar"
         }
       ],
       "data_ok": true,
