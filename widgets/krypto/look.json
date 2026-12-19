@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "BTC, ETH, SOL, XRP price in EUR, 24h change in %, 7-day curve, refresh", "asked": "", "theme": false, "build": "coins",
+ "things": ["ticker tape", "candlestick", "coin", "order book", "price board at an exchange", "terminal screen"],
+ "ideas": [
+  {"name": "Exchange board", "body": "dark terminal ground, rows of coin, price, change as colored words, a thin sparkline per row", "holds": "row = coin, right column = 24h change, line = 7 days", "detail": "no candles, no volume", "own": false, "ground": "#0E1116 #161B22 #3FB950 #F85149 dark twin #0E1116", "type": "default", "rows": "symbol bold, price monospaced, change colored with arrow", "fit": 5, "calm": false},
+  {"name": "Coin hero", "body": "big BTC price with large area chart, other coins as small chips below", "holds": "hero = BTC price, area = 7 days, chips = others", "detail": "others without charts", "own": false, "ground": "#F7931A #1A1205 #FFFFFF dark twin #1A1205", "type": "rounded", "rows": "chips", "fit": 3, "calm": false},
+  {"name": "Ticker tape", "body": "a horizontal strip per coin like a tape, change as a colored block", "holds": "block color = direction", "detail": "no curve", "own": false, "ground": "#111827 #1F2937 #22C55E #EF4444", "type": "default", "rows": "tape strip", "fit": 3, "calm": false},
+  {"name": "Calm card", "body": "white card, ink text, gray labels, one accent for the curves", "holds": "rows: coin, price, change, sparkline", "detail": "no ground color", "own": false, "ground": "#FFFFFF #1C1C1E #0A84FF dark twin #1C1C1E", "type": "default", "rows": "name, price, change", "fit": 4, "calm": true}
+ ]}

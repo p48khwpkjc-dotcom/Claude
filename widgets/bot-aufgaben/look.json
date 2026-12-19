@@ -1,0 +1,8 @@
+{"level": 2, "use": "personal", "core": "open tasks and ideas of the trading bot from the Notion database, each with title and state (Offen, Idee, priority); Erledigt per row; a button that opens Claude to add a new idea; refresh; count of open tasks and ideas", "asked": "adding an idea opens Claude, not Notion", "theme": false, "build": "tasks",
+ "things": ["kanban card", "ticket", "terminal prompt", "post-it", "checklist", "lightbulb"],
+ "ideas": [
+  {"name": "Terminal backlog", "body": "dark ground, rows like lines of a terminal, a prompt mark leads each row", "holds": "row = task, mark color = state", "detail": "no cards", "own": false, "ground": "#0D1117 #161B22 #7EE787 #D2A8FF", "type": "default", "rows": "title, state word, Erledigt", "fit": 4, "calm": false},
+  {"name": "Ticket stubs", "body": "each row led by a small tag with its state (Idee or Offen), deep teal ground", "holds": "tag = state, title = task", "detail": "no priority color fills", "own": false, "ground": "#0F3D3E #145A5B #FFFFFF #F5C26B", "type": "default", "rows": "tag, title, Erledigt", "fit": 4, "calm": false},
+  {"name": "Lightbulb board", "body": "a lightbulb mark for ideas, an empty box for tasks, on warm paper", "holds": "mark = kind", "detail": "no color per row", "own": false, "ground": "#FFF7E6 #2B2416", "type": "rounded", "rows": "mark, title, state", "fit": 3, "calm": false},
+  {"name": "Calm card", "body": "white card, ink and gray, one indigo accent for the idea mark and the count", "holds": "rows: title, state line, Erledigt", "detail": "no ground color", "own": false, "ground": "#FFFFFF #1C1C1E #4F46E5", "type": "default", "rows": "title, state, Erledigt", "fit": 5, "calm": true}
+ ]}

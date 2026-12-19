@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "3 habits today: water 0 of 8 glasses, push-ups 0 of 50, reading 0 of 20 min; plus and minus per habit; progress to goal; week history; streak; resets at midnight", "asked": "", "theme": false, "build": "water",
+ "things": ["water glass", "dumbbell", "book", "ring of progress", "tally marks", "habit calendar"],
+ "ideas": [
+  {"name": "Three rings", "body": "3 thick rings side by side, each filling to its goal, icon in the middle", "holds": "ring = share of goal, number under it", "detail": "no labels beyond name", "own": false, "ground": "#0F1A14 #1C2B22 #4ADE80 #60A5FA #FBBF24 dark twin #0F1A14", "type": "rounded", "rows": "ring, count, plus", "fit": 4, "calm": false},
+  {"name": "Filling bars", "body": "per habit a capsule bar from margin to margin, filling in its own color, plus and minus at the end", "holds": "bar = share, words = count of goal", "detail": "no rings", "own": false, "ground": "#FFFFFF #F2F5F3 #16A34A dark twin #151A17", "type": "rounded", "rows": "icon tile, name, count of goal, minus, plus", "fit": 5, "calm": false},
+  {"name": "Tally board", "body": "marks repeated per unit, solid when done", "holds": "8 drops for water, 5 marks of 10 push-ups, 4 marks of 5 min", "detail": "no history", "own": false, "ground": "#FFF8EC #2A2117", "type": "default", "rows": "marks row", "fit": 4, "calm": false},
+  {"name": "Calm card", "body": "white card, ink, gray, one green accent for bars", "holds": "rows with count and plus", "detail": "no color per habit", "own": false, "ground": "#FFFFFF #1C1C1E #34C759", "type": "default", "rows": "name, count of goal, plus", "fit": 4, "calm": true}
+ ]}

@@ -1,0 +1,38 @@
+{
+ "skill": "070e2f67.e7fd836b",
+ "harness": "1.1",
+ "name": "Bot-Aufgaben",
+ "prompt": "Offene Aufgaben und Ideen für meinen Tech-Rotation-Bot aus der Notion-Datenbank „Bot-Aufgaben“ (Ansicht „Widget“), über den Connector Notion. Jede Zeile mit Titel, Status und Priorität, ein „Erledigt“-Button pro Zeile, ein Zähler oben. Neue Ideen kommen über Claude in die Datenbank, nicht über Notion.",
+ "look": {
+  "level": 2,
+  "style": "Terminal backlog",
+  "idea": "Was beim Bot noch offen ist und welche Ideen warten",
+  "hero": "Zähler offen und Ideen, darunter die Zeilen",
+  "archetype": "color-coded list",
+  "palette": "deep purple ground, white ink, pink accent for ideas and high priority",
+  "type": "default"
+ },
+ "hosts": [
+  "app.notion.com",
+  "www.notion.so"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Notion",
+  "tools": [
+   "notion-query-data-sources",
+   "notion-update-page"
+  ],
+  "reads": [
+   "notion-query-data-sources"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  }
+ ]
+}

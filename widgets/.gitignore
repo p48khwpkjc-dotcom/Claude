@@ -1,0 +1,8 @@
+# Nur die Widget-Quellen (widget.js, widget.json, look.json) gehören ins Repo.
+# Beispieldaten, Prüfbilder und generierte Dateien des Widget-Checkers bleiben lokal.
+replies.json
+preview.json
+index.html
+start.js
+kept
+*.svg
